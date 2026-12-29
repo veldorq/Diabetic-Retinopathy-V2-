@@ -1,0 +1,6 @@
+{
+  "name": "RetinaScreen",
+  "description": "Offline-friendly, privacy-first Diabetic Retinopathy screening prototype for community health workers.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
